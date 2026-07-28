@@ -1,0 +1,14 @@
+{
+  "name": "excelcloud-registration-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Two-page static registration website with GitHub Actions, Nexus, S3, CloudFront, and Slack",
+  "scripts": {
+    "validate": "node scripts/validate-site.mjs",
+    "test": "node --test scripts/site.test.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

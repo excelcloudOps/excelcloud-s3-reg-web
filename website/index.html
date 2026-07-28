@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ExcelCloud online program registration">
+  <meta name="registration-endpoint" content="">
+  <title>ExcelCloud | Program Registration</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="ExcelCloud home">
+      <span class="brand-mark">EC</span>
+      <span><strong>ExcelCloud</strong><small>Cloud Engineering & Technical Training</small></span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#program">Program</a>
+      <a class="button button-small" href="#registration">Register</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="program">
+      <div>
+        <p class="eyebrow">Accelerated DevOps Masterclass</p>
+        <h1>Build production-ready cloud and DevOps skills.</h1>
+        <p class="hero-copy">Register for instructor-led training covering Linux, Git, GitHub Actions, AWS, Terraform, Docker, Kubernetes, security, and observability.</p>
+        <div class="facts" aria-label="Program facts">
+          <span><strong>Format</strong> Live on Zoom</span>
+          <span><strong>Schedule</strong> Monday–Friday</span>
+          <span><strong>Time</strong> 9:30–11:00 PM ET</span>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>What you receive</h2>
+        <ul>
+          <li>Guided labs and mini projects</li>
+          <li>GitHub portfolio development</li>
+          <li>CI/CD and cloud deployment practice</li>
+          <li>Interview preparation support</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="registration-section" id="registration">
+      <div class="section-heading">
+        <p class="eyebrow">Registration form</p>
+        <h2>Reserve your place</h2>
+        <p>Complete the form below. Required fields are marked with an asterisk.</p>
+      </div>
+
+      <form id="registration-form" class="registration-form" novalidate>
+        <div class="form-grid">
+          <label>First name *
+            <input type="text" name="firstName" autocomplete="given-name" required maxlength="60">
+          </label>
+          <label>Last name *
+            <input type="text" name="lastName" autocomplete="family-name" required maxlength="60">
+          </label>
+          <label>Email address *
+            <input type="email" name="email" autocomplete="email" required maxlength="120">
+          </label>
+          <label>Phone number *
+            <input type="tel" name="phone" autocomplete="tel" required maxlength="25" pattern="[0-9+() .-]{7,25}">
+          </label>
+          <label>Current experience *
+            <select name="experience" required>
+              <option value="">Select one</option>
+              <option>New to IT</option>
+              <option>IT support or systems administration</option>
+              <option>Software development</option>
+              <option>Cloud or DevOps experience</option>
+            </select>
+          </label>
+          <label>Preferred payment option *
+            <select name="paymentOption" required>
+              <option value="">Select one</option>
+              <option>One-time payment</option>
+              <option>Installment plan</option>
+              <option>Request more information</option>
+            </select>
+          </label>
+        </div>
+
+        <label>What would you like to achieve?
+          <textarea name="goal" rows="4" maxlength="500" placeholder="Share your learning or career goal."></textarea>
+        </label>
+
+        <label class="checkbox-label">
+          <input type="checkbox" name="consent" required>
+          <span>I agree that ExcelCloud may contact me about this registration. *</span>
+        </label>
+
+        <div id="form-message" class="form-message" role="status" aria-live="polite"></div>
+        <button class="button" type="submit">Submit registration</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> ExcelCloud Technologies LLC</p>
+    <p>Cloud Engineering, Software, and Technical Training</p>
+  </footer>
+</body>
+</html>
